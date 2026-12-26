@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="favicon.png" type="image/png" />
+    <link rel="stylesheet" href="style.css" />
+    <title>CSS View Control</title>
+  </head>
+  <body>
+    <header>HEADER</header>
+
+    <nav>
+      <button data-select-view="ViewOne">View One</button>
+      <button data-select-view="ViewTwo">View Two</button>
+      <button data-select-view="ViewMissing">View Missing</button>
+    </nav>
+
+    <main data-view="InitialView"><h2>Main: Initial View</h2></main>
+    <main data-view="ViewOne"><h2>Main: View One</h2></main>
+    <main data-view="ViewTwo"><h2>Main: View Two</h2></main>
+    <main data-view="ActuatorMissing"><h2>Main: Actuator Missing</h2></main>
+
+    <footer>FOOTER</footer>
+
+    <script type="module">
+      import CssViewControl from './src/CssViewControl.js';
+
+      CssViewControl('InitialView');
+    </script>
+  </body>
+</html>

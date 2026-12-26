@@ -1,0 +1,40 @@
+html,
+body {
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;
+
+  display: grid;
+  grid-template-rows: 2em 1.5em auto 1.5em;
+  grid-template-areas:
+    'header'
+    'navigation'
+    'main'
+    'footer';
+  background-color: black;
+}
+
+header {
+  grid-area: header;
+  background-color: red;
+}
+
+nav {
+  grid-area: navigation;
+  background-color: orange;
+}
+
+main {
+  display: none;
+  grid-area: main;
+  background-color: yellow;
+
+  &::after {
+    content: attr(data-view);
+  }
+}
+
+footer {
+  grid-area: footer;
+  background-color: greenyellow;
+}

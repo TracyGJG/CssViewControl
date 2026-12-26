@@ -1,0 +1,30 @@
+{
+  "name": "cssviewcontrol",
+  "version": "1.0.0",
+  "description": "Utility function to enable view switching using CSS and data attributes.",
+  "main": "index.js",
+  "type": "module",
+  "files": [
+    "src/CssViewControl.js"
+  ],
+  "scripts": {
+    "pub": "npm publish --access public",
+    "log": "npm login --scope=@tgjgilmore"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TracyGJG/CssViewControl.git"
+  },
+  "keywords": [
+    "CSS",
+    "JS",
+    "DOM",
+    "View control"
+  ],
+  "author": "TGJ Gilmore <tracyg.gilmore+npm@gmail.com>",
+  "license": "CC0-1.0",
+  "bugs": {
+    "url": "https://github.com/TracyGJG/CssViewControl/issues"
+  },
+  "homepage": "https://github.com/TracyGJG/CssViewControl#readme"
+}
