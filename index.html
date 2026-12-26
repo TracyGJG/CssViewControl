@@ -16,9 +16,31 @@
       <button data-select-view="ViewMissing">View Missing</button>
     </nav>
 
-    <main data-view="InitialView"><h2>Main: Initial View</h2></main>
-    <main data-view="ViewOne"><h2>Main: View One</h2></main>
-    <main data-view="ViewTwo"><h2>Main: View Two</h2></main>
+    <main data-view="InitialView">
+      <h2>Main: Initial View</h2>
+    </main>
+    <main data-view="ViewOne">
+      <div class="sectioned">
+        <h2>Main: View One</h2>
+        <section data-section="SectionA"><h3>Section Alpha</h3></section>
+        <section data-section="SectionB"><h3>Section Beta</h3></section>
+        <div>
+          <button data-select-section="SectionA">Section A</button>
+          <button data-select-section="SectionB">Section B</button>
+        </div>
+      </div>
+    </main>
+    <main data-view="ViewTwo">
+      <div class="sectioned">
+        <h2>Main: View Two</h2>
+        <section data-section="SectionG"><h3>Section Gamma</h3></section>
+        <section data-section="SectionD"><h3>Section Delta</h3></section>
+        <div>
+          <button data-select-section="SectionG">Section G</button>
+          <button data-select-section="SectionD">Section D</button>
+        </div>
+      </div>
+    </main>
     <main data-view="ActuatorMissing"><h2>Main: Actuator Missing</h2></main>
 
     <footer>FOOTER</footer>

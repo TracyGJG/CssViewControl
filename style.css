@@ -28,13 +28,19 @@ main {
   display: none;
   grid-area: main;
   background-color: yellow;
-
-  &::after {
-    content: attr(data-view);
-  }
 }
 
 footer {
   grid-area: footer;
   background-color: greenyellow;
+}
+
+.sectioned {
+  display: grid;
+  grid-template-rows: 1.5em auto 1.25em;
+
+  & > section {
+    display: none;
+    inset: 0;
+  }
 }

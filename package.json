@@ -1,5 +1,5 @@
 {
-  "name": "cssviewcontrol",
+  "name": "@tgjgilmore/css-view-control",
   "version": "1.0.0",
   "description": "Utility function to enable view switching using CSS and data attributes.",
   "main": "index.js",
